@@ -31,3 +31,11 @@ build/
 
 ### VS Code ###
 .vscode/
+
+# Local
+.env
+.env.*
+!.env.example
+.DS_Store
+__MACOSX/
+.claude/settings.local.json
